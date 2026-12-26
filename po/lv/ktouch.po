@@ -10,21 +10,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2009, 2010, 2011, 2012, 2013.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ktouch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:39+0000\n"
-"PO-Revision-Date: 2025-08-25 12:02+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -169,7 +170,7 @@ msgstr "Jauns tastatūras izkārtojums"
 #: src/editor/newresourceassistant.cpp:43
 #, kde-format
 msgid "Template"
-msgstr "Sagatave"
+msgstr "Veidne"
 
 #. i18n: ectx: property (text), widget (QToolButton, m_deleteKeyToolButton)
 #: src/editor/resourceeditor.cpp:49
@@ -317,12 +318,12 @@ msgstr "Noņemt"
 #: src/editor/resourcetemplatewidget.cpp:45
 #, kde-format
 msgid "Use another course as template"
-msgstr "Izmantot citu kursu kā sagatavi"
+msgstr "Izmantot citu kursu kā veidni"
 
 #: src/editor/resourcetemplatewidget.cpp:48
 #, kde-format
 msgid "Use another keyboard layout as template"
-msgstr "Kā sagatavi izmantot citu tastatūras izkārtojumu"
+msgstr "Kā veidni izmantot citu tastatūras izkārtojumu"
 
 #: src/editor/resourcetypeswidget.cpp:20
 #, kde-format
@@ -338,7 +339,7 @@ msgstr "Tastatūras izkārtojums"
 #: src/ktouch.kcfg:9
 #, kde-format
 msgid "The keyboard layout to use on non-X11 platforms"
-msgstr "Tastatūras izkārtojums, ko izmantot uz ne X11 platformām"
+msgstr "Tastatūras izkārtojums, ko izmantot platformās, kas nav X11"
 
 #. i18n: ectx: label, entry (EnforceTypingErrorCorrection), group (Training)
 #: src/ktouch.kcfg:15
@@ -376,7 +377,8 @@ msgstr "Atstarpes taustiņš rindas beigās pārslēgs uz jaunu rindu."
 msgid ""
 "The minimum required amount of strokes per minute to unlock the next lesson."
 msgstr ""
-"Minimālais taustiņu spiedienu skaits minūtē, lai atslēgtu jaunu nodarbību."
+"Minimālais nepieciešamais taustiņu nospiedienu skaits minūtē, lai atslēgtu "
+"nākamo nodarbību."
 
 #. i18n: ectx: label, entry (RequiredAccuracy), group (Training)
 #: src/ktouch.kcfg:41
@@ -396,7 +398,7 @@ msgstr "Tastatūras iekrāsošanas krāsa, lai izceltu katra pirksta taustiņus.
 #: src/ktouch.kcfg:61
 #, kde-format
 msgid "How transparent finger colors should be shown."
-msgstr "Kā parādīt caurspīdīgas pirksta krāsas."
+msgstr "Cik caurspīdīgas būs pirkstu krāsas."
 
 #. i18n: ectx: label, entry (LastUsedProfileId), group (Session)
 #: src/ktouch.kcfg:69
@@ -412,7 +414,7 @@ msgstr "Apmācība"
 #: src/ktouchcontext.cpp:128
 #, kde-format
 msgid "Training Settings"
-msgstr "Apmācības statistika"
+msgstr "Apmācības iestatījumi"
 
 #: src/ktouchcontext.cpp:129
 #, kde-format
@@ -456,8 +458,8 @@ msgid ""
 "Copyright (C) 2011-2015 by Sebastian Gottfried\n"
 "Copyright (C) 2000-2007 by Håvard Frøiland and Andreas Nicolai"
 msgstr ""
-"Autortiesības (C) 2011—2012 Sebastian Gottfried\n"
-"Autortiesības (C) 2000—2007 Håvard Frøiland un Andreas Nicolai"
+"Autortiesības © 2011–2015 Sebastian Gottfried\n"
+"Autortiesības © 2000–2007 Håvard Frøiland un Andreas Nicolai"
 
 #: src/main.cpp:42
 #, kde-format
@@ -527,7 +529,7 @@ msgstr "Pievienot ceļu QML importa ceļu sarakstam"
 #: src/mainwindow.cpp:59
 #, kde-format
 msgid "%1 has encountered a runtime error and has to be closed."
-msgstr "„%1“ saskārās ar izpildlaika kļūdu un ir aizvērta."
+msgstr "„%1“ radās izpildlaika kļūda, un programma tiks aizvērta."
 
 #: src/models/charactersmodel.cpp:195
 #, kde-format
@@ -537,7 +539,7 @@ msgstr "Rakstzīme"
 #: src/models/charactersmodel.cpp:197
 #, kde-format
 msgid "Modifier ID"
-msgstr "Modifikatora ID"
+msgstr "Modificētājtaustiņa ID"
 
 #: src/models/charactersmodel.cpp:199
 #, kde-format
@@ -595,7 +597,7 @@ msgstr "<i>Nezināms</i>"
 #, kde-format
 msgctxt "Statistics on lesson:"
 msgid "Lesson:"
-msgstr "Nodarbības:"
+msgstr "Nodarbība:"
 
 #: src/qml/common/LearningProgressChart.qml:85
 #, kde-format
@@ -615,7 +617,7 @@ msgstr "Rakstzīmes minūtē:"
 #: src/qml/homescreen/CourseSelector.qml:148
 #, kde-format
 msgid "Courses For Your Keyboard Layout"
-msgstr "Kursu jūsu tastatūras izkārtojumam"
+msgstr "Kursi jūsu tastatūras izkārtojumam"
 
 #: src/qml/homescreen/CourseSelector.qml:163
 #, kde-format
@@ -653,10 +655,9 @@ msgid ""
 "configure your computer to use the correct keyboard layout. Otherwise you "
 "will have to use your current keyboard layout to type the lesson text."
 msgstr ""
-"„KTouch“ nevar pārslēgt tastatūras izkārtojumus. Pirms treniņa jums ir "
-"jākonfigurē datora iestatījumi, lai tas izmantotu pašreizējo tastatūras "
-"izkārtojumu. Pretējā gadījumā nodarbības teksts būs jāizmanto ar pašreizējo "
-"tastatūras izkārtojumu."
+"„KTouch“ nevar pārslēgt vai iestatīt tastatūras izkārtojumus. Pirms "
+"apmācības datorā jāiestata pareizais tastatūras izkārtojums. Pretējā "
+"gadījumā nodarbības teksts būs jāraksta ar pašreizējo izkārtojumu."
 
 #: src/qml/homescreen/KeyboardLayoutMismatchMessage.qml:66
 #, kde-format
@@ -666,12 +667,12 @@ msgstr "Konfigurēt tastatūru"
 #: src/qml/homescreen/LessonDeletedMessage.qml:44
 #, kde-format
 msgid "Lesson <b>%1</b> deleted."
-msgstr "Nodarbība <b>%1</b> ir dzēsts."
+msgstr "Nodarbība <b>%1</b> ir dzēsta."
 
 #: src/qml/homescreen/LessonDeletedMessage.qml:45
 #, kde-format
 msgid "Lesson without title deleted."
-msgstr "Ir dzēst nodarbība bez nosaukuma."
+msgstr "Nodarbība bez nosaukuma ir dzēsta."
 
 #: src/qml/homescreen/LessonDeletedMessage.qml:52
 #, kde-format
@@ -714,7 +715,7 @@ msgstr "Pabeigts"
 #: src/qml/homescreen/LessonLockedNotice.qml:45
 #, kde-format
 msgid "Complete Previous Lessons to Unlock"
-msgstr "Lai atslēgtu, pabeidziet iepriekšējo nodarbību"
+msgstr "Lai atslēgtu, pabeidziet iepriekšējās nodarbības"
 
 #: src/qml/homescreen/LessonSelector.qml:182
 #, kde-format
@@ -760,7 +761,7 @@ msgstr "Rediģēt"
 #: src/qml/homescreen/ProfileDetailsItem.qml:203
 #, kde-format
 msgid "Do you really want to delete the profile \"<b>%1</b>\"?"
-msgstr "Vai tiešām vēlaties dzēst profilu <b>%1</b>?"
+msgstr "Vai tiešām vēlaties dzēst profilu „<b>%1</b>“?"
 
 #: src/qml/homescreen/ProfileDetailsItem.qml:219
 #, kde-format
@@ -770,7 +771,7 @@ msgstr "Atcelt"
 #: src/qml/homescreen/ProfileForm.qml:37
 #, kde-format
 msgid "Before you start training, please introduce yourself:"
-msgstr "Pirms sākat apmācību, iepazīstiniet sevi:"
+msgstr "Pirms sākat apmācību, pastāstiet par sevi:"
 
 #: src/qml/homescreen/ProfileForm.qml:43
 #, kde-format
@@ -790,7 +791,7 @@ msgstr "Nodarbības tiek atslēgtas, jūsu prasmēm laika gaitā uzlabojoties."
 #: src/qml/homescreen/ProfileForm.qml:72
 #, kde-format
 msgid "I am an experienced machine typist and want to improve my skills"
-msgstr "Esmu pieredzējis datorraktītājs un vēlos uzlabot savas prasmes"
+msgstr "Man ir pieredze datorrakstīšanā, un es vēlos uzlabot savas prasmes"
 
 #: src/qml/homescreen/ProfileForm.qml:82
 #, kde-format
@@ -831,7 +832,7 @@ msgstr "Kļūdas:"
 #: src/qml/trainingscreen/TrainingScreenMenu.qml:69
 #, kde-format
 msgid "Return to Home Screen"
-msgstr "Atgriezties mājas ekrānā"
+msgstr "Atgriezties sākuma ekrānā"
 
 #: src/qml/scorescreen/ScoreScreen.qml:167
 #, kde-format
@@ -886,7 +887,7 @@ msgstr "Kļūdas"
 #, kde-format
 msgctxt "Show a statistic over one or more lessons"
 msgid "Over"
-msgstr "Pāri"
+msgstr "Par"
 
 #: src/qml/scorescreen/ScoreScreen.qml:309
 #, kde-format
@@ -916,7 +917,7 @@ msgstr "Turpināt apmācību"
 #: src/qml/trainingscreen/TrainingScreenMenu.qml:54
 #, kde-format
 msgid "Restart Lesson"
-msgstr "Pārstartēt nodarbību"
+msgstr "Sākt nodarbību no jauna"
 
 #: src/qml/trainingscreen/TrainingScreenToolbar.qml:26
 #, kde-format
@@ -1044,19 +1045,19 @@ msgstr "Jaunas rakstzīmes:"
 #: src/ui/customlessoneditordialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_newKeyToolButton)
 #: src/ui/keyboardlayouteditor.ui:22
 #, kde-format
 msgid "Create new normal key"
-msgstr "Izveidot jaunu normālo taustiņu"
+msgstr "Izveidot jaunu parasto taustiņu"
 
 #. i18n: ectx: property (text), widget (QToolButton, m_newKeyToolButton)
 #: src/ui/keyboardlayouteditor.ui:25
 #, kde-format
 msgid "Normal Key"
-msgstr "Normālais taustiņš"
+msgstr "Parastais taustiņš"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_newSpecialKeyToolButton)
 #: src/ui/keyboardlayouteditor.ui:41
@@ -1274,7 +1275,7 @@ msgstr "Etiķete:"
 #: src/ui/keyboardlayoutpropertieswidget.ui:626
 #, kde-format
 msgid "Modifier ID:"
-msgstr "Modifikatora ID:"
+msgstr "Modificētājtaustiņa ID:"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_openTextFileButton)
 #: src/ui/lessontexteditor.ui:31
@@ -1334,7 +1335,7 @@ msgstr "Pāriet uz nākamo rindu ar:"
 #: src/ui/trainingconfigwidget.ui:82
 #, kde-format
 msgid "Ret&urn"
-msgstr "At&griezties"
+msgstr "Ret&urn"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_NextLineWithSpace)
 #: src/ui/trainingconfigwidget.ui:89
@@ -1428,12 +1429,12 @@ msgstr "Noņemt taustiņu"
 #: src/undocommands/keyboardlayoutcommands.cpp:260
 #, kde-format
 msgid "Set key geometry"
-msgstr "Iestatīt tastatūras ģeometriju"
+msgstr "Iestatīt taustiņa ģeometriju"
 
 #: src/undocommands/keyboardlayoutcommands.cpp:298
 #, kde-format
 msgid "Set key finger"
-msgstr "Iestatīt tastatūras pirkstu"
+msgstr "Iestatīt taustiņa pirkstu"
 
 #: src/undocommands/keyboardlayoutcommands.cpp:344
 #, kde-format
@@ -1458,7 +1459,7 @@ msgstr "Iestatīt taustiņa rakstzīmes vērtību"
 #: src/undocommands/keyboardlayoutcommands.cpp:534
 #, kde-format
 msgid "Set key character modifier"
-msgstr "Iestatīt taustiņa rakstzīmes modifikatoru"
+msgstr "Iestatīt taustiņa rakstzīmes modificētājtaustiņu"
 
 #: src/undocommands/keyboardlayoutcommands.cpp:581
 #, kde-format
@@ -1478,13 +1479,12 @@ msgstr "Iestatīt speciālā taustiņa etiķeti"
 #: src/undocommands/keyboardlayoutcommands.cpp:713
 #, kde-format
 msgid "Set special key modifier ID"
-msgstr "Iestatīt speciālā taustiņa modifikatora ID"
+msgstr "Iestatīt speciālā taustiņa modificētājtaustiņa ID"
 
 #~ msgid "Choose Keyboard Layout"
 #~ msgstr "Izvēlēties tastatūras izkārtojumu"
 
 #, fuzzy
-#~| msgid "Create new normal key"
 #~ msgid "Create New Custom Lesson"
 #~ msgstr "Izveidot jaunu normālo taustiņu"
 
@@ -1496,7 +1496,6 @@ msgstr "Iestatīt speciālā taustiņa modifikatora ID"
 #~ msgstr "Renderēšanai lietot OpenGL (eksperimentāls)"
 
 #, fuzzy
-#~| msgid "This Lesson"
 #~ msgid "Edit Custom Lesson"
 #~ msgstr "Šī nodarbība"
 
