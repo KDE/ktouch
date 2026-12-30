@@ -9,13 +9,13 @@
 # Renan Cakirerk, 2010.
 # obsoleteman <tulliana@gmail.com>, 2008-2009,2012.
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:39+0000\n"
-"PO-Revision-Date: 2026-05-02 19:55+0300\n"
+"PO-Revision-Date: 2026-12-29 23:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -64,7 +64,7 @@ msgstr "Kişisel ders metinlerini depolamak için bir yer"
 #: src/core/userdataaccess.cpp:113
 #, kde-format
 msgid "No course with ID %1"
-msgstr "%1 kimlikli bir ders yok"
+msgstr "%1 kimlikli bir kurs yok"
 
 #: src/core/userdataaccess.cpp:328
 #, kde-format
@@ -100,12 +100,12 @@ msgstr "Sağ alt"
 #: src/editor/resourceeditor.cpp:246
 #, kde-format
 msgid "Error while opening course"
-msgstr "Ders açılırken hata"
+msgstr "Kurs açılırken hata"
 
 #: src/editor/courseeditor.cpp:93
 #, kde-format
 msgid "Built-in courses can only be viewed."
-msgstr "İçsel dersler yalnızca görüntülenebilir."
+msgstr "Yerleşik kurslar yalnızca görüntülenebilir."
 
 #: src/editor/keyboardlayouteditor.cpp:89 src/editor/resourceeditor.cpp:189
 #: src/editor/resourceeditor.cpp:277
@@ -133,7 +133,7 @@ msgstr[1] "%1 Karakter"
 #: src/editor/lessontexteditor.cpp:67
 #, kde-format
 msgid "Text files (*.txt)"
-msgstr "Metil dosyaları (*.txt)"
+msgstr "Metin dosyaları (*.txt)"
 
 #: src/editor/lessontexteditor.cpp:76
 #, kde-format
@@ -159,7 +159,7 @@ msgstr "Yeni…"
 #: src/editor/newresourceassistant.cpp:35
 #, kde-format
 msgid "New course"
-msgstr "Yeni Ders"
+msgstr "Yeni Kurs"
 
 #: src/editor/newresourceassistant.cpp:39
 #, kde-format
@@ -194,32 +194,32 @@ msgstr "Dışa Aktar"
 #, kde-format
 msgctxt "@title:window"
 msgid "Course and Keyboard Layout Editor"
-msgstr "Ders ve Klavye Yerleşimi Düzenleyicisi"
+msgstr "Kurs ve Klavye Yerleşimi Düzenleyicisi"
 
 #: src/editor/resourceeditor.cpp:66
 #, kde-format
 msgid "Create a new course or keyboard layout"
-msgstr "Yeni bir ders veya klavye yerleşimi oluştur"
+msgstr "Yeni bir kurs veya klavye yerleşimi oluştur"
 
 #: src/editor/resourceeditor.cpp:68
 #, kde-format
 msgid "Delete the current selected course or keyboard layout"
-msgstr "Seçili dersi veya klavye yerleşimini sil"
+msgstr "Seçili kursu veya klavye yerleşimini sil"
 
 #: src/editor/resourceeditor.cpp:78
 #, kde-format
 msgid "Import a course or keyboard layout from a file"
-msgstr "Bir dosyadan ders veya klavye yerleşimi içe aktar"
+msgstr "Bir dosyadan kurs veya klavye yerleşimi içe aktar"
 
 #: src/editor/resourceeditor.cpp:80
 #, kde-format
 msgid "Export the current selected course or keyboard layout to a file"
-msgstr "Seçili dersi veya klavye yerleşimini bir dosyaya aktar"
+msgstr "Seçili kursu veya klavye yerleşimini bir dosyaya aktar"
 
 #: src/editor/resourceeditor.cpp:172
 #, kde-format
 msgid "Error while deleting course"
-msgstr "Ders silinirken hata"
+msgstr "Kurs silinirken hata"
 
 #: src/editor/resourceeditor.cpp:194
 #, kde-format
@@ -240,7 +240,7 @@ msgstr "Seçili dosya içe aktarılamadı."
 #: src/editor/resourceeditor.cpp:258
 #, kde-format
 msgid "Error while saving course"
-msgstr "Ders kaydedilirken hata"
+msgstr "Kurs kaydedilirken hata"
 
 #: src/editor/resourceeditor.cpp:289
 #, kde-format
@@ -250,7 +250,7 @@ msgstr "Klavye yerleşimi kaydedilirken hata"
 #: src/editor/resourceeditor.cpp:376
 #, kde-format
 msgid "Course <b>%1</b> deleted"
-msgstr "<b>%1</b> dersi silindi"
+msgstr "<b>%1</b> kursu silindi"
 
 #: src/editor/resourceeditor.cpp:380
 #, kde-format
@@ -260,7 +260,7 @@ msgstr "<b>%1</b> klavye yerleşimi silindi"
 #: src/editor/resourceeditor.cpp:414
 #, kde-format
 msgid "Error while saving course to disk."
-msgstr "Ders diske kaydedilirken hata."
+msgstr "Kurs diske kaydedilirken hata."
 
 #: src/editor/resourceeditor.cpp:448
 #, kde-format
@@ -270,24 +270,25 @@ msgstr "Klavye yerleşimi diske kaydedilirken hata."
 #: src/editor/resourceeditor.cpp:518
 #, kde-format
 msgid "The selected course is already present as a built-in course."
-msgstr "Seçili ders zaten dahili ders olarak mevcut."
+msgstr "Seçili kurs zaten yerleşik bir kurs olarak var."
 
 #: src/editor/resourceeditor.cpp:519 src/editor/resourceeditor.cpp:540
 #, kde-format
 msgid "Import as new course"
-msgstr "Yeni ders olarak içe aktar"
+msgstr "Yeni kurs olarak içe aktar"
 
 #: src/editor/resourceeditor.cpp:539
 #, kde-format
 msgid "The selected course is already present as a user course."
-msgstr "Seçili ders zaten bir kullanıcı dersi olarak mevcut."
+msgstr "Seçili kurs, hâlihazırda bir kullanıcı kursu olarak var."
 
 #: src/editor/resourceeditor.cpp:588
 #, kde-format
 msgid ""
 "The selected keyboard layout is already present as a built-in keyboard "
 "layout."
-msgstr "Seçili klavye yerleşimi hâlihazırda dahili bir yerleşim olarak var."
+msgstr ""
+"Seçili klavye yerleşimi zaten yerleşik bir klavye yerleşimi olarak var."
 
 #: src/editor/resourceeditor.cpp:589 src/editor/resourceeditor.cpp:605
 #, kde-format
@@ -314,7 +315,7 @@ msgstr "Yok Say"
 #: src/editor/resourcetemplatewidget.cpp:45
 #, kde-format
 msgid "Use another course as template"
-msgstr "Şablon olarak farklı ders kullan"
+msgstr "Şablon olarak başka bir kurs kullan"
 
 #: src/editor/resourcetemplatewidget.cpp:48
 #, kde-format
@@ -324,7 +325,7 @@ msgstr "Şablon olarak farklı klavye yerleşimi kullan"
 #: src/editor/resourcetypeswidget.cpp:20
 #, kde-format
 msgid "Course"
-msgstr "Ders"
+msgstr "Kurs"
 
 #: src/editor/resourcetypeswidget.cpp:24
 #, kde-format
@@ -432,7 +433,7 @@ msgstr "Klavyeyi Yapılandır"
 #: src/ktouchcontext.cpp:159
 #, kde-format
 msgid "Course and Keyboard Layout Editor..."
-msgstr "Ders ve Klavye Yerleşimi Düzenleyicisi…"
+msgstr "Kurs ve Klavye Yerleşimi Düzenleyicisi…"
 
 #: src/ktouchcontext.cpp:169
 #, kde-format
@@ -442,7 +443,7 @@ msgstr "Klavyeyi Yapılandır…"
 #: src/main.cpp:30
 #, kde-format
 msgid "Typewriting Trainer"
-msgstr "Yazım Eğiticisi"
+msgstr "Klavye Yazımı Eğiticisi"
 
 #: src/main.cpp:32
 #, kde-format
@@ -516,7 +517,7 @@ msgstr "Bütün klavye dosyası ve alıştırmaların yaratıcıları"
 #: src/main.cpp:65
 #, kde-format
 msgid "Launch the course and keyboard layout editor"
-msgstr "Dersi ve klavye yerleşimi düzenleyicisini çalıştır"
+msgstr "Kurs ve klavye yerleşimi düzenleyicisini başlat"
 
 #: src/main.cpp:67
 #, kde-format
@@ -561,7 +562,7 @@ msgstr "Başlık"
 #: src/models/resourcemodel.cpp:177 src/qml/homescreen/CourseSelector.qml:163
 #, kde-format
 msgid "Courses"
-msgstr "Dersler"
+msgstr "Kurslar"
 
 #: src/models/resourcemodel.cpp:211
 #, kde-format
@@ -599,7 +600,7 @@ msgstr "Ders:"
 #: src/qml/common/LearningProgressChart.qml:85
 #, kde-format
 msgid "Training on:"
-msgstr "Antreman konusu:"
+msgstr "Eğitim konusu:"
 
 #: src/qml/common/LearningProgressChart.qml:91
 #, kde-format
@@ -614,17 +615,17 @@ msgstr "Karakter/dak:"
 #: src/qml/homescreen/CourseSelector.qml:148
 #, kde-format
 msgid "Courses For Your Keyboard Layout"
-msgstr "Klavye Yerleşiminiz için Dersler"
+msgstr "Klavye Yerleşiminize Uygun Kurslar"
 
 #: src/qml/homescreen/CourseSelector.qml:163
 #, kde-format
 msgid "Other Courses"
-msgstr "Diğer Dersler"
+msgstr "Diğer Kurslar"
 
 #: src/qml/homescreen/InitialProfileDialog.qml:17
 #, kde-format
 msgid "Welcome to Typewriting Trainer"
-msgstr "Yazım Eğiticiye Hoş Geldiniz"
+msgstr "Klavye Yazımı Eğiticisi’ne Hoş Geldiniz"
 
 #: src/qml/homescreen/InitialProfileDialog.qml:32
 #: src/qml/homescreen/LessonSelector.qml:369
@@ -635,7 +636,7 @@ msgstr "Eğitimi Başlat"
 #: src/qml/homescreen/KeyboardLayoutMismatchMessage.qml:48
 #, kde-format
 msgid "The selected course is intended for a specific keyboard layout."
-msgstr "Seçili ders, belirli bir klavye yerleşimi için yapılmıştır."
+msgstr "Seçili kurs, belirli bir klavye yerleşimi için hazırlanmıştır."
 
 #: src/qml/homescreen/KeyboardLayoutMismatchMessage.qml:49
 #, kde-format
@@ -643,7 +644,7 @@ msgid ""
 "The selected course is not intended for your computer's active keyboard "
 "layout."
 msgstr ""
-"Seçili ders, bilgisayarınızdaki etkin klavye yerleşimi için yapılmamıştır."
+"Seçili kurs, bilgisayarınızın etkin klavye yerleşimi için hazırlanmamıştır."
 
 #: src/qml/homescreen/KeyboardLayoutMismatchMessage.qml:57
 #, kde-format
@@ -652,8 +653,8 @@ msgid ""
 "configure your computer to use the correct keyboard layout. Otherwise you "
 "will have to use your current keyboard layout to type the lesson text."
 msgstr ""
-"K Onparmak, klavye yerleşimlerinizi değiştiremez veya ayarlayamaz. "
-"Antremandan önce, bilgisayarınızı doğru klavye yerleşimini kullanması için "
+"KTouch, klavye yerleşimlerinizi değiştiremez veya ayarlayamaz. Antrenmandan "
+"önce, bilgisayarınızı doğru klavye yerleşimini kullanması için "
 "yapılandırmalısınız. Diğer türlü ders metnine başlarken geçerli klavye "
 "yerleşiminizi kullanmak durumunda kalırsınız."
 
@@ -835,7 +836,7 @@ msgstr "Ana Ekrana Dön"
 #: src/qml/scorescreen/ScoreScreen.qml:167
 #, kde-format
 msgid "Repeat Lesson"
-msgstr "Dersi Tekrarla"
+msgstr "Dersi Yinele"
 
 #: src/qml/scorescreen/ScoreScreen.qml:175
 #, kde-format
@@ -855,7 +856,7 @@ msgstr "Bu dersi geçemediniz."
 #: src/qml/scorescreen/ScoreScreen.qml:238
 #, kde-format
 msgid "Repeat the lesson. Your skills will improve automatically over time."
-msgstr "Dersi tekrar edin. Yetenekleriniz zamanla iyileşecektir."
+msgstr "Dersi yineleyin. Yetenekleriniz zamanla kendiliğinden gelişecektir."
 
 #: src/qml/scorescreen/ScoreScreen.qml:240
 #, kde-format
@@ -993,7 +994,7 @@ msgstr " %"
 #: src/ui/courseeditor.ui:53 src/ui/newcoursewidget.ui:38
 #, kde-format
 msgid "Keyboard layout:"
-msgstr "Klavye yerleşimleri:"
+msgstr "Klavye yerleşimi:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_descriptionLabel)
 #: src/ui/courseeditor.ui:73 src/ui/newcoursewidget.ui:58
@@ -1041,7 +1042,7 @@ msgstr "Yeni karakterler:"
 #: src/ui/customlessoneditordialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "İletişim Penceresi"
+msgstr "İletişim Kutusu"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_newKeyToolButton)
 #: src/ui/keyboardlayouteditor.ui:22
@@ -1205,7 +1206,7 @@ msgstr "Karakterler"
 #: src/ui/keyboardlayoutpropertieswidget.ui:501
 #, kde-format
 msgid "Add new character"
-msgstr "yeni karakter ekle"
+msgstr "Yeni karakter ekle"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_removeCharacterButton)
 #: src/ui/keyboardlayoutpropertieswidget.ui:511
@@ -1283,7 +1284,7 @@ msgstr "Bir metin dosyası aç…"
 #: src/ui/lessontexteditor.ui:44
 #, kde-format
 msgid "Wrap lines automatically"
-msgstr "Satırları otomatik kaydır"
+msgstr "Satırları kendiliğinden kaydır"
 
 #. i18n: ectx: property (text), widget (QLabel, m_characterCountLabel)
 #: src/ui/lessontexteditor.ui:70
@@ -1349,7 +1350,7 @@ msgstr "Ders kilit açma sınırları"
 #: src/ui/trainingconfigwidget.ui:126
 #, kde-format
 msgid "Minimum strokes &per minute:"
-msgstr "Dakikadaki asgari vuruş sayısı:"
+msgstr "Dakika başına en az &vuruş sayısı:"
 
 #. i18n: ectx: property (text), widget (QLabel, requiredAccuracyLabel)
 #: src/ui/trainingconfigwidget.ui:149
