@@ -1,0 +1,165 @@
+<?xml version="1.0" ?>
+<!DOCTYPE refentry PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+<!ENTITY i18n-ktouch "<application
+>Yazım Eğiticisi</application
+>">
+<!ENTITY % Turkish "INCLUDE">
+]>
+
+<refentry lang="&language;">
+<refentryinfo>
+<title
+>&ktouch; Kullanıcı Kılavuzu</title>
+<author
+><firstname
+>Ben</firstname
+><surname
+>Burton</surname
+> <contrib
+>&ktouch; kılavuz sayfası.</contrib
+> <email
+>bab@debian.org</email
+></author>
+<date
+>2021‒01‒05</date>
+<releaseinfo
+>&ktouch; 2.3.0 (Uygulamalar 20.12)</releaseinfo>
+<productname
+>KDE Uygulamaları</productname>
+</refentryinfo>
+
+<refmeta>
+<refentrytitle
+><command
+>ktouch</command
+></refentrytitle>
+<manvolnum
+>1</manvolnum>
+</refmeta>
+
+<refnamediv>
+<refname
+><command
+>ktouch</command
+></refname>
+<refpurpose
+>&kde; tarafından yapılan bir klavye kullanımı öğreticisi</refpurpose>
+</refnamediv>
+
+<refsynopsisdiv>
+<cmdsynopsis
+><command
+>ktouch</command
+> <group choice="opt"
+><option
+>--resource-editor</option
+></group
+> <group choice="opt"
+><option
+>-I --import-path</option
+> <replaceable
+>yol</replaceable
+></group
+> </cmdsynopsis>
+</refsynopsisdiv>
+
+<refsect1>
+<title
+>Açıklama</title>
+<para
+>&i18n-ktouch;, on parmak yazmayı öğrenmek için bir programdır. Klavyede hızlı ve doğru yazmayı öğrenmenize yardımcı olur. Her parmağın klavyede bir yeri ve basması gereken düğmeleri vardır.</para
+> 
+<para
+>&i18n-ktouch;, size alıştırma metinleri sunarak on parmak yazmayı öğrenmenize yardımcı olur ve becerinize göre farklı düzeylere uyum sağlar. Sırada hangi düğmeye basılacağını ve doğru parmağı görüntüleyebilir.</para>
+<para
+>Bu uygulama, resmî &kde; eğitim modülünün bir parçasıdır.</para>
+</refsect1>
+
+<refsect1>
+<title
+>&ktouch; Seçenekleri</title>
+<variablelist>
+<varlistentry>
+<term
+><option
+>--resource-editor</option
+></term>
+<listitem
+><para
+>Kurs ve klavye yerleşimi düzenleyicisini çalıştır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>-I --import-path</option
+> <replaceable
+>yol</replaceable
+></term>
+<listitem
+><para
+>Yolu, QML içe aktarma yolları listesinin başına ekle.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</refsect1>
+
+<refsect1>
+<title
+>Ayrıca Bakınız</title>
+<simplelist>
+<member
+>Daha ayrıntılı kullanıcı belgelendirmesine <ulink url="help:/ktouch"
+>help:/ktouch</ulink
+> adresinden erişilebilir (bu &URL;’yi &konqueror; içine girin veya <userinput
+><command
+>khelpcenter</command
+> <parameter
+>help:/ktouch</parameter
+></userinput
+> komutunu çalıştırın).</member>
+<member
+>kf5options(7)</member
+> <!-- only for application with a GUI-->
+<member
+>qt5options(7)</member
+> <!-- only for application with a GUI-->
+<member
+><ulink url="https://edu.kde.org/ktouch/"
+>&kde; eğitim web sitesinde</ulink
+> ek bilgiler de bulabilirsiniz.</member>
+</simplelist>
+
+</refsect1>
+
+<refsect1>
+<title
+>Yazarlar</title>
+<para
+>&ktouch;, <personname
+><firstname
+>Haavard</firstname
+><surname
+>Froeiland</surname
+></personname
+> <email
+>haavard@users.sourceforge.net</email
+> ve <personname
+><firstname
+>Andreas</firstname
+><surname
+>Nicolai</surname
+></personname
+> <email
+>Andreas.Nicolai@gmx.net</email
+> tarafından yazılmıştır. Bu kılavuz sayfası, <personname
+> <firstname
+>Ben</firstname
+><surname
+>Burton</surname
+></personname
+> tarafından &Debian; için hazırlanan sayfaya dayanır </para>
+</refsect1>
+
+</refentry>
