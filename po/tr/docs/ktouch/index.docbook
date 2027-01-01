@@ -1,0 +1,1668 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+ "dtd/kdedbx45.dtd" [
+<!ENTITY i18n-ktouch "<application
+>Yazım Eğiticisi</application
+>">
+<!ENTITY % addindex "IGNORE">
+<!ENTITY % Turkish "INCLUDE"
+><!-- change language only here -->
+]>
+
+<book id="ktouch" lang="&language;">
+
+<bookinfo>
+<title
+>&ktouch; El Kitabı</title>
+
+<authorgroup>
+
+<author
+><firstname
+>Håvard</firstname
+><surname
+>Frøiland</surname
+> <affiliation
+> <address
+>&Haavard.Froeiland.mail;</address>
+</affiliation>
+</author>
+
+<author
+><firstname
+>Andreas</firstname
+><surname
+>Nicolai</surname
+> <affiliation
+> <address
+><email
+>Andreas.nicolai@gmx.net</email
+></address>
+</affiliation>
+</author>
+
+<author
+><firstname
+>Sebastian</firstname
+><surname
+>Gottfried</surname
+> <affiliation
+> <address
+><email
+>sebastiangottfried@web.de</email
+></address>
+</affiliation>
+</author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+
+</authorgroup>
+
+
+<copyright>
+<year
+>1999-2007</year>
+<holder
+>Håvard Frøiland, Andreas Nicolai</holder>
+</copyright>
+<copyright>
+<year
+>2011-2019</year>
+<holder
+>Sebastian Gottfried</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2021‒01‒05</date>
+<releaseinfo
+>&ktouch; 2.3.0 (Uygulamalar 20.12)</releaseinfo>
+
+<abstract>
+<para
+>&i18n-ktouch;, on parmak yazmayı öğrenmek için bir programdır. &i18n-ktouch; size alıştırma yapacağınız metinler sağlar ve ne kadar iyi olduğunuza bağlı olarak farklı düzeylere uyum sağlar. Bir sonraki basılacak düğmeyi ve kullanılacak doğru parmağı görüntüler.</para>
+
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>on parmak yazım</keyword>
+<keyword
+>on parmak yazma</keyword>
+<keyword
+>yazma</keyword>
+<keyword
+>daktilo yazımı</keyword>
+<keyword
+>eğitim</keyword>
+<keyword
+>KTouch</keyword>
+<keyword
+>dokuınma</keyword>
+<keyword
+>type</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="learning">
+<title
+>&i18n-ktouch; ile On Parmak Yazmayı Öğrenme</title>
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<sect2>
+<title
+>&i18n-ktouch; Nedir?</title>
+<para
+>&i18n-ktouch;, on parmak yazmayı öğrenmek için bir programdır.</para>
+<para
+>&i18n-ktouch; size alıştırma yapacağınız metinler sağlar ve ne kadar iyi olduğunuza bağlı olarak farklı düzeylere uyum sağlar. Klavyenizi gösterir ve bir sonraki basılacak düğmeyi ve kullanılacak doğru parmağı belirtir.</para>
+
+<screenshot>
+<screeninfo
+>&i18n-ktouch; ana ekranı</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="main_screen_default_color.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; ana ekranı</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>&i18n-ktouch;, çoğunlukla kişisel kullanımı hedefleyen bir on parmak yazma öğreticisidir. Doğru düğmeleri bulmak için sürekli klavyeye bakmak zorunda kalmadan (bu sizi çok yavaşlatır) tüm parmaklarla yazmayı adım adım öğrenirsiniz. </para>
+</sect2>
+
+<sect2>
+<title
+>Özellikler</title>
+
+<para
+>&i18n-ktouch;, geçerli sürümünde aşağıdakiler gibi epeyce özelliğe sahiptir:</para>
+<itemizedlist>
+<listitem
+><simpara
+>Birçok dilde düzinelerce farklı kurs ve rahat bir kurs düzenleyicisiyle gelir</simpara
+></listitem>
+<listitem
+><simpara
+>Kullanıcı tanımlı yerleşimleri kullanma ve düzenleme yeteneğiyle farklı klavye yerleşimlerini destekler</simpara
+></listitem>
+<listitem
+><simpara
+>Eğitim oturumunuz sırasında &i18n-ktouch;, sizin veya öğretmeninizin ilerlemenizi çözümlemesine yardımcı olmak için kapsamlı istatistiksel bilgi toplar</simpara
+></listitem>
+</itemizedlist>
+<para
+>Bu kılavuzun ilgili bölümlerinde ele alınacak daha birçok özellik vardır. </para>
+</sect2>
+</sect1>
+
+
+<sect1 id="getting_started">
+<title
+>Başlarken</title>
+
+<para
+>İşte &i18n-ktouch; uygulamasının iş başında bir başka ekran görüntüsü, bu kez Almanca klavye ve eğitim dersiyle:</para>
+
+<screenshot>
+<screeninfo
+>&i18n-ktouch; ana ekranı</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="main_window_german.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; ana ekranı</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>&i18n-ktouch; ile on parmak yazmayı öğrenmek ve programı kullanmak çok basit olsa da sonraki bölümlerde &i18n-ktouch; uygulamasına biraz daha yakından bakacağız.</para>
+
+<sect2 id="creating_profile">
+<title
+>İlk Profilinizi Oluşturma</title>
+
+<para
+>&i18n-ktouch; uygulamasını ilk kez başlattığınızda, ilk profilinizi oluşturmanıza yardımcı olan özel bir ekran açılır. Profilinizin adını ve yazma becerilerinizin düzeyini seçebilirsiniz. </para>
+<tip>
+<para
+>Seçtiğiniz düzey, &i18n-ktouch; uygulamasının genel çalışmasını belirler. Yeni başlayan kipinde derslerin kilidi, siz onları geçtikçe birer birer açılır; ileri düzey kullanıcılar için ise tüm dersler en baştan kullanılabilir. </para>
+</tip>
+<note>
+<para
+>Seçiminizi iyi düşünün; bir profilin türünü daha sonra değiştiremezsiniz. Ancak bu kararı yeniden gözden geçirmek için her zaman yeni profiller oluşturabilirsiniz. </para>
+</note>
+
+<screenshot>
+<screeninfo
+>&i18n-ktouch; karşılama ekranı</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="welcome_screen.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; karşılama ekranı</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+><guibutton
+>Eğitimi Başlat</guibutton
+> düğmesine bastıktan sonra ana ekrana götürülürsünüz. &i18n-ktouch; uygulamasını bir sonraki çalıştırışınızda da ilk göreceğiniz ekran bu olur. </para>
+</sect2>
+
+<sect2 id="picking_a_lesson">
+<title
+>Ders Seçme</title>
+
+<para
+>&i18n-ktouch; ana ekranı, bir araç çubuğundan ve kurs seçicisinden oluşur. Daha çok bilgi için <xref linkend="training_preparation"/> bölümüne bakın. </para>
+<screenshot>
+<screeninfo
+>&i18n-ktouch; giriş ekranı</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="home_screen.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; giriş ekranı</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>&i18n-ktouch;, geçerli klavye yerleşiminiz için kullanılabilen ilk kursu gösterir. </para>
+
+<para
+>Pencerenin sağ bölümündeki küçük görsellerine tıklayarak kurslar arasında geçiş yapabilir veya <link linkend="custom_lessons"
+>özel dersleri</link
+> seçebilirsiniz. </para>
+
+<note>
+<para
+>Bazı platformlarda, özellikle &Microsoft; &Windows; üzerinde, klavye yerleşiminin otomatik algılanması kullanılamaz. Bu durumda araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-configure.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine tıklayıp <guisubmenu
+>Klavyeyi Yapılandır…</guisubmenu
+> alt menüsünü seçmeniz ve klavye yerleşiminin adını veya sizinkine benzeyen bir klavye yerleşimini seçmeniz gerekir. Klavyeniz listede yoksa kendi klavye yerleşiminizi tanımlayabilirsiniz; <xref linkend="create_layouts"/> bölümüne bakın. </para>
+</note>
+<para
+>Dersinizi pencerenin solundaki listeden seçin. <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-object-locked.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> ile gösterilen kilitli dersleri, geçerli becerileriniz için pek zor olduklarından seçemezsiniz. Yenilerinin kilidini açmak için dersleri geçin. Seçili dersin ön izlemesi, ders listesinin sağında gösterilir. </para>
+<tip>
+<para
+>Seçili kursla ilgili daha çok bilgi, kurs başlığının yanındaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-dialog-information.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesi kullanılarak gösterilebilir ve yeniden gizlenebilir. </para>
+</tip>
+<para
+>Seçimi bitirdiğinizde &i18n-ktouch; eğitim ekranına gitmek için <guibutton
+>Eğitimi Başlat</guibutton
+> düğmesine tıklayın. </para>
+</sect2>
+
+<sect2 id="training">
+<title
+>Eğitim</title>
+<para
+>&i18n-ktouch; eğitim penceresi üç ana bölüm gösterir: </para>
+<orderedlist>
+<listitem
+><simpara
+>Üstteki bilgi kutularında bazı yazım istatistikleri</simpara
+></listitem>
+<listitem
+><simpara
+>Yazmanız gereken metin</simpara
+></listitem>
+<listitem
+><simpara
+>Klavye görselleştirmesi</simpara
+></listitem>
+</orderedlist>
+<screenshot>
+<screeninfo
+>&i18n-ktouch; eğitim ekranı</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="main_screen_default_color.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; eğitim ekranı</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<note>
+  <para
+>Eğitim ekranı bölümlerinin görünürlüğü, <link linkend="configuration_dialog"
+>&i18n-ktouch; yapılandırma iletişim kutusu</link
+> kullanılarak yapılandırılabilir. </para>
+</note>
+
+<para
+>İki işaret parmağınızı, klavyenizde orta karakter satırının ortasına yakın, iki küçük dokunsal imleyicisi olan iki düğmenin üzerine yerleştirin. Bunu yaptığınızda diğer parmaklarınız kendi düğmelerini hemen hemen kendiliğinden bulur. Başparmaklarınız boşluk düğmesinin üzerinde durmalıdır; on parmak yazarken onları kullanacağınız tek düğme budur. Diğer parmaklar, orta satırdaki imli düğmelere komşu üç düğmenin üzerine yerleştirilmelidir. Aynı parmağa ait düğmeler renkleriyle gruplanmıştır. Ellerinizi olabildiğince az hareket ettirmeye çalışın ve bir karakter yazdıktan sonra parmaklarınızı her zaman dinlenme konumlarına döndürmeye çalışın. </para>
+<para
+>Ekranın ortasındaki metni yazmaya başlayın. Basmanız gereken bir sonraki düğme, klavye görselleştirmesinde her zaman vurgulanır. Yazarken hata yapabilir ve yanlış düğmeye basabilirsiniz. Bu durumda karakterler kırmızı görüntülenir ve yanlış yazılan karakterleri silmek için gerektiği kadar &Backspace; düğmesine basmanız gerekir. </para>
+<para
+>Bir metin satırını başarıyla tamamladığınızda sonraki satıra ilerlemek için &Enter; düğmesine basmanız gerekir. </para>
+<tip>
+<para
+>Sonraki satıra ilerlemek için kullanılan düğme, <link linkend="configuration_dialog"
+>&i18n-ktouch; yapılandırma iletişim kutusu</link
+> kullanılarak değiştirilebilir </para>
+</tip>
+</sect2>
+
+<sect2 id="review_your_progress">
+<title
+>İlerlemenizi Gözden Geçirme</title>
+<para
+>Bir dersi tamamladığınızda &i18n-ktouch; puan ekranına geçer. Geçerli eğitim ve ders istatistiklerinizi görüntüler ve önceki eğitim oturumlarının grafiksel bir geçmişini gösterir. </para>
+<screenshot>
+<screeninfo
+>&i18n-ktouch; istatistik iletişim kutusu</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="statistics_dialog.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; istatistik iletişim kutusu</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>İstatistik iletişim kutusunda belirli bir dersi veya <guilabel
+>Tüm Dersler</guilabel
+> ögesini göstermeyi seçebilirsiniz. Bu, genel başarım ile belirli derslerdeki beceriyi ayırt etmek için yararlıdır. </para>
+<para
+>Sonraki derse hazır hissediyorsanız geçerli kursun sonraki dersiyle sürdürmek için araç çubuğundaki <guibutton
+>Sonraki Ders</guibutton
+> düğmesine, becerilerinizi geçerli derste yeniden denemek için <guibutton
+>Dersi Yinele</guibutton
+> düğmesine basın. <guibutton
+>Sonraki Ders</guibutton
+> düğmesi yalnızca dersi geçtiyseniz kullanılabilir. </para>
+<para
+>Başka bir derse veya kursa geçmek istiyorsanız <guibutton
+>Ana Ekrana Dön</guibutton
+> düğmesine basın. </para>
+<para
+>&i18n-ktouch; ile eğitimi sürdürmek istemiyorsanız uygulama penceresini kapatmanız yeterlidir. </para>
+</sect2>
+</sect1>
+
+<sect1 id="training_preparation">
+<title
+>Eğitim Hazırlığı</title>
+<para
+>&i18n-ktouch; ana ekranındaki hemen hemen her şey kendini açıklar nitelikte olmalıdır. Üstteki araç çubuğu, &i18n-ktouch; ayarlarını görüntüleyip yapılandırabileceğiniz yerdir. Kurs seçicisi, kurslarla ilgili bilgileri görüntülemek ve kurslar arasında geçiş yapmak için kullanılabilir. </para>
+
+<sect2 id="toolbar">
+  <title
+>&i18n-ktouch; Araç Çubuğu</title>
+<para
+>&i18n-ktouch; araç çubuğunun solunda profil düğmesi, sağında uygulama menüsü düğmesi bulunur. </para>
+
+<sect3 id="profile_management">
+<title
+>Profil Yönetimi</title>
+<para
+>Ana ekran araç çubuğunun solundaki, profilinizin adını taşıyan profil düğmesi &i18n-ktouch; profillerini yönetmek için kullanılabilir. </para>
+
+<screenshot>
+<screeninfo
+>&i18n-ktouch; içinde profil yönetimi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="profiles.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; içinde profil yönetimi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Var olan profillerin ayarlarını gözden geçirebilir, onları silebilir veya <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-add.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesini kullanarak yeni bir profil oluşturabilirsiniz. </para>
+<para
+>Gözden geçirme kipine geçmek için <guibutton
+>Düzenle</guibutton
+> düğmesine basın. Bir profili seçip ana ekrana dönmek için <guibutton
+>Seçili Profili Kullan</guibutton
+> düğmesine basın. </para>
+
+<screenshot>
+<screeninfo
+>Profil bilgisini gözden geçirme</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="profiles1.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Profil bilgisini gözden geçirme</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+</sect3>
+
+<sect3 id="ktouch_menu">
+<title
+>&i18n-ktouch; Menüsü</title>
+<para
+>&i18n-ktouch; menüsü, ana ekranın araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-configure.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesi kullanılarak açılabilir. </para>
+
+<screenshot>
+<screeninfo
+>&i18n-ktouch; Menüsü</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="ktouch_menu.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&i18n-ktouch; Menüsü</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Menü ögelerinin kısa açıklamalarıyla birlikte bir listesini aşağıda bulabilirsiniz. </para>
+<variablelist>
+<varlistentry>
+  <term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>F</keycap
+></keycombo
+> </shortcut
+> <guimenuitem
+>Tam Ekran Kipi</guimenuitem
+></menuchoice>
+</term>
+<listitem
+><para
+>&i18n-ktouch; tam ekran kipini <action
+>açar/kapatır</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guimenuitem
+>Kurs ve Klavye Yerleşimi Düzenleyicisi…</guimenuitem
+></term>
+<listitem
+><para
+>&i18n-ktouch; <link linkend="extending"
+>düzenleyici penceresini</link
+> <action
+>açar</action
+> </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guimenuitem
+>Klavye Yazımı Eğiticisi Uygulamasını Yapılandır…</guimenuitem
+></term>
+<listitem
+><para
+>&i18n-ktouch; <link linkend="configuration_dialog"
+>yapılandırma iletişim kutusunu</link
+> <action
+>görüntüler</action
+> </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guimenuitem
+>Kısayolları Yapılandır…</guimenuitem
+></term>
+<listitem
+><para
+>Bazı eylemlerle ilişkilendirmek istediğiniz kısayolları <action
+>yapılandırır</action
+> </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guimenuitem
+>Klavyeyi Yapılandır…</guimenuitem
+></term>
+<listitem
+><para
+>Klavye ayarlarını yapılandırmak için &systemsettings; modülüne bir kısayol. Farklı bir klavye yerleşiminde eğitime hazırlanmak için yararlıdır. </para>
+<note>
+<para
+>Klavye yerleşimini kendiliğinden algılama desteği olmayan platformlarda, özellikle &Microsoft; &Windows; üzerinde, bu girdinin yerini &i18n-ktouch; klavye yerleşimini elle seçmek için bir alt menü alır. </para>
+</note>
+</listitem>
+</varlistentry>
+
+</variablelist>
+
+<para
+>&i18n-ktouch;, ortak &kde; <guimenu
+>Yardım</guimenu
+> menüsü ögesini içerir; daha çok bilgi için &kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> ile ilgili bölümünü okuyun. </para>
+</sect3>
+
+<sect3 id="configuration_dialog">
+<title
+>Yapılandırma iletişim kutusu</title>
+
+<para
+>&i18n-ktouch; uygulamasını epeyce özelleştirebilirsiniz. Ayarlar tüm profiller için genel olarak geçerlidir. Yapılandırma iletişim kutusunu, ana ekranın üst araç çubuğunun sağındaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-configure.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basıp ardından <guimenuitem
+>Klavye Yazımı Eğiticisi Uygulamasını Yapılandır…</guimenuitem
+> ögesini seçerek açın.</para>
+
+ <variablelist>
+   <varlistentry>
+     <term
+><guilabel
+>Eğitim Ayarları</guilabel
+></term>
+     <listitem>
+       <para
+>Bu iletişim kutusunda, öğretici penceresinin görünüşünü ve &i18n-ktouch; uygulamasının eğitim sırasında nasıl davranacağını denetleyen seçenekleri seçebilirsiniz.</para>
+<screenshot>
+<screeninfo
+>Eğitim Seçenekleri</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="training_options.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Eğitim Seçenekleri</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<para
+><guilabel
+>Yazım hatalarının düzeltilmesini zorunlu kıl</guilabel
+> onay kutusu, yazım hatalarının düzeltilmesi gerekip gerekmediğini denetlemek için kullanılabilir. </para>
+<para
+>Eğitim sırasında istatistik ve klavye bölmelerinin görünürlüğünü <guilabel
+>Klavyeyi göster</guilabel
+> ve <guilabel
+>Gerçek zaman istatistiklerini göster</guilabel
+> onay kutularını kullanarak denetleyebilirsiniz. </para>
+<para
+>Eğitim metninin sonraki satırına geçmek için kullanılacak düğme vuruşu iki seçenekten biri olabilir: &Enter; veya &Space;. </para>
+<para
+><guilabel
+>Ders kilit açma sınırları</guilabel
+>, daha üst düzey derslerin kilidinin açılmasını denetleyen ayarları seçmek için kullanılabilir. &i18n-ktouch;, verilen sınırları her düzeyin sonunda denetler ve sonraki dersin kilidini açıp açmayacağına karar verir. Dakika başına karakter olarak yazma hızı ve doğruluk <emphasis
+>birlikte</emphasis
+> <guilabel
+>Ders kilit açma sınırları</guilabel
+> değerlerinin üzerinde veya bunlara eşitse &i18n-ktouch; bir üst düzey dersin kilidini açar. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+  <term
+><guilabel
+>Renk Ayarları</guilabel
+></term>
+  <listitem>
+<para
+>Bu iletişim kutusunda &i18n-ktouch; tarafından kullanılan renkleri ayarlayabilirsiniz.</para>
+<screenshot>
+<screeninfo
+>Renk ayarları</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="color_options.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Renk ayarları</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<para
+>Her parmağın düğmeleri için arka plan rengini seçebilirsiniz. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+</sect3>
+</sect2>
+
+<sect2 id="course_and_lessons_selection">
+<title
+>Kurs ve Ders Seçimi</title>
+<para
+>&i18n-ktouch;, klavye yerleşiminizi kendiliğinden algılar ve yalnızca bu yerleşim için eniyilenmiş kursları gösterir. </para>
+<note>
+<para
+>Bazı platformlarda, özellikle &Windows; üzerinde, klavye yerleşiminin otomatik algılanması kullanılamaz. Klavye yerleşiminizi elle seçmek için uygulama menüsünü kullanın. </para>
+</note>
+<sect3 id="switching_courses">
+<title
+>Kurs Değiştirme</title>
+<para
+>Klavye yerleşiminiz için birden çok kurs varsa kurs adını gösteren etiketin sağındaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-arrow-left.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> ve <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-arrow-right.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmelerini kullanarak beğendiğinizi seçebilirsiniz. Yalnızca bir kurs varsa düğmeler görünmez. </para>
+</sect3>
+<sect3 id="unlocking_lessons">
+<title
+>Derslerin Kilidini Açma</title>
+<para
+><link linkend="creating_profile"
+>İlk profil oluşturma</link
+> sırasında <guilabel
+>Daktilo yazımı konusunda hiç bilgim yok veya çok az bilgim var</guilabel
+> seçeneğini seçtiyseniz bazı derslerin kilitli olduğunu görürsünüz. Bu ögeler <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-object-locked.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> simgesiyle imlenmiştir ve önceki dersleri geçene kadar bunlara erişilemez. </para>
+<note>
+<para
+>Dersleri geçmeyle ilgili ayarlar <link linkend="configuration_dialog"
+>&i18n-ktouch; yapılandırma iletişim kutusu</link
+> kullanılarak değiştirilebilir. </para>
+</note>
+</sect3>
+<sect3 id="training_on_a_different_keyboard_layout">
+<title
+>Farklı Bir Klavye Yerleşiminde Eğitim</title>
+<para
+>&i18n-ktouch; ile eğitim için herhangi bir klavye yerleşimi kullanılabilir. Fiziksel klavyenizdeki etiketlere bakmaksızın eğiticinin vurguladığı düğmelere basmanız yeterlidir. </para>
+<para
+>Farklı bir klavye yerleşimi seçmek için uygulama menüsünde <menuchoice
+><guimenu
+>Klavyeyi Yapılandır…</guimenu
+></menuchoice
+> ögesini seçin. Bundan sonra &i18n-ktouch; buna göre uyarlanır ve size bu yerleşimin kurslarını sunar. </para>
+<note>
+<para
+>Klavye yerleşimini kendiliğinden algılamayan platformlarda, özellikle &Microsoft; &Windows; üzerinde, önce işletim sisteminizi eğitim yapmak istediğiniz yerleşimi kullanacak biçimde yapılandırmanız, ardından uygulama menüsünden &i18n-ktouch; içinde aynı yerleşimi seçmeniz gerekir. </para>
+</note>
+</sect3>
+</sect2>
+</sect1>
+
+<sect1 id="efficient_training">
+<title
+>Verimli Eğitim</title>
+<sect2 id="training_techniques">
+<title
+>Eğitim Teknikleri</title>
+<para
+>Aşağıda, on parmak yazmayı öğrenme teknikleriyle ilgili bazı genel öneriler bulabilirsiniz. </para>
+<sect3 id="steady_speed">
+<title
+>Sabit Hız</title>
+<para
+>On parmak yazmayı öğrenirken verimli olmak için yalnızca olabildiğince hızlı yazmaya çalışmak değil, sabit bir hızı korumak ve düğmelere basmak için doğal bir ritim bulmak önemlidir. </para>
+</sect3>
+<sect3 id="accuracy_is_a_king">
+<title
+>Doğruluk Her Şeyden Önce Gelir</title>
+<para
+>Bir sonraki önemli şey, dikkati doğruluğa odaklamaktır. Yalnızca o anda kilidi açık düğmelerin kullanımında ustalaşırsanız, yani onlarla çok az hata yaparsanız, daha da çok düğmeyle uğraşılan sonraki derslerde şansınız olur. Çok az hata yaparsanız hemen hemen kendiliğinden ustalaştığınızı fark edersiniz ve o kadar çok hatayı düzeltmek zorunda kalmazsanız değerli zamanınızdan tasarruf edersiniz. </para>
+<note>
+<para
+>Sonraki dersin kilidini açmak için gereken varsayılan doğruluk düzeyinin %​98 olmasının, hız gereksinimlerinin ise dakikada yalnızca 180 karakterle oldukça ılımlı olmasının nedeni de budur. </para>
+</note>
+</sect3>
+<sect3 id="correcting_mistakes">
+<title
+>Hataları Düzeltme</title>
+<para
+>Hata yaptıysanız onları verimli biçimde düzeltmek önemlidir. Tek tek karakterleri düzeltmek hemen hemen her zaman tüm sözcüğü düzeltmekten daha yavaştır. İkincisi için yalnızca <keycombo
+>&Ctrl;&Backspace;</keycombo
+> düğmelerine basıp sözcüğü yeniden yazmanız yeterlidir. Bunun zihinsel yükü çok küçüktür. Birincisi için ise önce hatanızın yerini bulmanız, tam olarak hatanın yerine kadar silmeniz, sözcüğün eksik bölümünü belirlemeniz ve yeniden yazmanız gerekir. Bu, tüm sözcüğü yeniden yazmaktan çok daha fazla dikkat gerektirir. </para>
+</sect3>
+</sect2>
+<sect2 id="pausing_the_training_session">
+<title
+>Eğitim Oturumunu Duraklatma</title>
+<sect3 id="automatically_pausing">
+<title
+>Kendiliğinden</title>
+<para
+>Bir eğitim oturumundayken herhangi bir iletişim kutusu açarsanız veya farklı bir uygulamaya geçerseniz eğitim duraklatılır ve siz &i18n-ktouch; penceresini yeniden odağa alıp bir düğmeye basana kadar süreölçer durur. </para>
+<para
+>Kullanıcı beş saniye boyunca hiçbir şey yapmazsa eğitim oturumu yine duraklatılır. </para>
+</sect3>
+<sect3 id="manually_pausing">
+<title
+>Elle</title>
+<para
+>Araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-media-playback-pause.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesini kullanarak geçerli oturumu elle duraklatabilirsiniz. </para>
+<para
+>Araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-go-home.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine tıklarsanız &i18n-ktouch; geçerli oturumu duraklatır ve bazı başka eylemler içeren bir bindirme menüsü gösterir. </para>
+<screenshot>
+<screeninfo
+>Duraklatıldığında &i18n-ktouch; menüsü</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="pause_options.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Duraklatıldığında &i18n-ktouch; menüsü</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</sect3>
+</sect2>
+</sect1>
+
+<sect1 id="tracking_learning_progress">
+<title
+>Öğrenme İlerlemesini İzleme</title>
+<para
+>Bir dersi tamamladıktan sonra hemen ana ekrana dönmezsiniz. Bunun yerine özel bir özet ve istatistik ekranı gösterilir. </para>
+<sect2 id="Speed_and_accuracy_statistics">
+<title
+>Hız ve Doğruluk İstatistikleri</title>
+<screenshot>
+<screeninfo
+>Puan ekranı ilerleme sayfası</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="score_screen.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Puan ekranı ilerleme sayfası</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<sect3 id="filter_per_lesson">
+<title
+>Derse Göre Süzme</title>
+<para
+>Hız ve doğruluk istatistikleri sayfasının yardımıyla öğrenme ilerlemenizi gözden geçirebilir ve zayıf yönlerinizi belirleyebilirsiniz. </para>
+<para
+>İstatistik verileri, <guilabel
+>Üzerinden</guilabel
+> etiketinin yanındaki açılır kutu kullanılarak derse göre süzülebilir. Bu özellik, geçerli dersteki ilerlemenizi denetlemek ve bunu diğer derslerdeki ilerlemeyle karşılaştırmak için yararlı olabilir. </para>
+<screenshot>
+<screeninfo
+>İstatistik aralığı açılır menüsü</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="statistics_over.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>İstatistik aralığı açılır menüsü</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<para
+>Oturumla ilgili ek veriler bindirmelerde görüntülenebilir. Fare imlecini grafikte bir noktanın üzerine getirirseniz &i18n-ktouch; ilgili oturumun istatistiklerini gösterir. </para>
+<screenshot>
+<screeninfo
+>Ders başına ilerleme</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="statistics_hovering.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Ders başına ilerleme</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</sect3>
+</sect2>
+<sect2 id="errors_statistics">
+<title
+>Hata İstatistikleri</title>
+<para
+>Puan ekranı, <guilabel
+>Göster</guilabel
+> etiketinin yanındaki açılır menü kullanılarak her düğmenin hata oranını gösterecek biçimde değiştirilebilir. </para>
+<screenshot>
+<screeninfo
+>İstatistik kipini değiştirme</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="statistics_show.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>İstatistik kipini değiştirme</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<para
+>Bu kipte &i18n-ktouch;, son eğitim oturumundaki her düğme için bir hata çubuk çizeneği gösterir. </para>
+<screenshot>
+<screeninfo
+>Düğmelere göre hata çizeneği</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="score_screen_errors.png"
+format="PNG"/></imageobject>
+<textobject
+><phrase
+>Düğmelere göre hata çizeneği</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+<para
+><guilabel
+>Göster</guilabel
+> etiketinin yanındaki aynı açılır menüyü kullanarak dersler grafiğine geri dönebilirsiniz. </para>
+<para
+>Dersi geçtiyseniz araç çubuğundaki <guibutton
+>Sonraki Ders</guibutton
+> düğmesine basarak hemen sonraki dersin eğitimine başlamayı seçebilirsiniz. Geçmediyseniz geçerli dersi <guibutton
+>Dersi Yinele</guibutton
+> ile yineleyebilir veya kalan düğmeyle ana ekrana dönebilirsiniz. </para>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="extending">
+<title
+>&i18n-ktouch; Uygulamasını Genişletme</title>
+
+<sect1 id="create_courses">
+<title
+>Kurs Oluşturma</title>
+<para
+>Yerleşik &i18n-ktouch; kurs ve klavye yerleşimi düzenleyicisini kullanarak kolayca kendi eğitim kursunuzu oluşturabilirsiniz. Ana ekran araç çubuğunun sağındaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-configure.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basın, ardından <guimenuitem
+>Kurs ve Klavye Yerleşimi Düzenleyicisi…</guimenuitem
+> ögesini seçin. Bir kurs dosyası açmayı, sıfırdan boş bir kurs oluşturmayı veya var olan bir kursu şablon olarak kullanmayı seçebilirsiniz.</para>
+<important>
+<para
+>Kurulum klasörüne yazma erişiminiz olsa bile yerleşik kursları düzenleyemezsiniz. </para>
+</important>
+
+<screenshot>
+<screeninfo
+>Kurs ve Klavye Yerleşimi Düzenleyicisi ana penceresi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="courses.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Kurs ve Klavye Yerleşimi Düzenleyicisi ana penceresi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<sect2 id="course_properties">
+<title
+>Kurs Özellikleri</title>
+<para
+>Kurs özellikleri, &i18n-ktouch; kurs oluşturma yardımcısı kullanılarak seçilebilir. Bu yardımcıyı çağırmak için <guilabel
+>Kurs ve Klavye Yerleşimi Düzenleyicisi</guilabel
+> penceresinin araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-document-new.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basmanız gerekir. </para>
+<para
+>&i18n-ktouch; oluşturma yardımcısının ilk sayfası, verinin türünü seçmenizi sağlar. <guilabel
+>Kurs</guilabel
+> ögesini seçin ve <guibutton
+>Sonraki</guibutton
+> düğmesine basın. </para>
+<screenshot>
+<screeninfo
+>Türü seçme</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Türü seçme</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yardımcının ikinci sayfası; kursun başlığını, klavye yerleşimini ve açıklamasını seçmenizi sağlar. </para>
+<screenshot>
+<screeninfo
+>Yeni kurs yardımcısının ikinci sayfası</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_course1.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni kurs yardımcısının ikinci sayfası</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Kurs başlığı, kurs listesindeki tez seçim menüsü girdisi ve istatistikler için önemlidir. </para>
+<para
+>Açıklama, ders yazarı ve varsa ders verisinin kaynağı hakkında bilgi vermek için kullanılmalıdır. Bu açıklama, &i18n-ktouch; ana ekranındaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-dialog-information.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basılarak gösterilebilir. </para>
+<para
+>Uygun değerleri girmeyi bitirdiğinizde <guibutton
+>Sonraki</guibutton
+> düğmesine basın. </para>
+<screenshot>
+<screeninfo
+>Yeni kurs yardımcısının üçüncü sayfası</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_course2.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni kurs yardımcısının üçüncü sayfası</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yardımcının üçüncü sayfasını kullanarak kursunuz için şablon olarak başka bir kurs seçebilirsiniz. Listeden kursu seçin ve <guibutton
+>Bitir</guibutton
+> düğmesine basın. </para>
+<screenshot>
+<screeninfo
+>Yeni kurs düzenleme penceresi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_course3.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni kurs düzenleme penceresi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>&i18n-ktouch;, kurs verilerinizi girmeniz için hazırlanmış kurs düzenleyicisi penceresini açar. </para>
+</sect2>
+
+<sect2 id="adding_lessons">
+<title
+>Ders Ekleme</title>
+<para
+>Kurs, sıralı bir ders kümesidir. On parmak yazmayı öğrenmede verimli olması için kursun içeriği birkaç gereksinimi karşılamalıdır. </para>
+<variablelist>
+<varlistentry
+><term
+><emphasis role="bold"
+>Ders için anlamlı bir ad seçin</emphasis
+></term>
+<listitem>
+<para
+>Her düzey için dersteki yeni karakterleri/düğmeleri belirtebilirsiniz. Yeni karakterleri ders başlığına eklemekte yarar vardır. <guilabel
+>Dersler</guilabel
+> listesindeki bir ad etiketine tıklayın ve anlamlı bir ad girin. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Ders başlığı olarak girdiğiniz metin, ana ekrandaki kurs listesinde ders bilgisi metni olarak gösterilir. Anlamlı bir başlığı varsa kullanıcının dersi seçmesi çok daha kolay olur. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>İlk ders ana sıra düğmelerini kapsamalıdır</emphasis
+></term>
+<listitem>
+<para
+>Genellikle bir klavyede, ikinci satırda işaret parmaklarına ait düğmeler için iki dokunsal imleyici vardır. Bu iki düğme ve dışa doğru komşu üçer düğme ana sıra düğmeleridir. ABD klavye yerleşimi için bunlar <emphasis
+>asdfjkl;</emphasis
+> düğmeleridir. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Bu sekiz düğme, her parmağın başlangıç konumudur. On parmak yazmayı başarıyla öğrenmek için önce bu düğmelerin yeri özümsenmelidir. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Ders başına iki yeni düğme tanıtın </emphasis
+></term>
+<listitem>
+<para
+>Düğmelerin kilidinin açılma sırası sabit değildir, ancak düğmeler genellikle iki elde aynı parmağa ait çiftler olarak tanıtılır. Ana sıra düğmelerinden daha uzaktakilere doğru ilerleyin. Böylece dördüncü satır en son tanıtılmalıdır. Dilinizdeki önemli karakterlerin düğmelerine öncelik verin; bu, tanıtım düzenini biraz esnetmeyi gerektirebilir. Örneğin Fransızcada aksanlar gerçekten önemlidir; bu, yalnızca aksan düğmesine odaklanan erken bir dersi haklı kılar. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Daha çok düğme tanıtılırsa eğitim alan kişi dersin zorluğundan bunalabilir ve isteğini yitirebilir. Gerçek sözcükler daha erken oluşturulabilsin diye önce önemli düğmeleri tanıtın. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Yeni düğmelere ek ağırlık verin</emphasis
+></term>
+<listitem>
+<para
+>Yeni tanıtılan düğmelere ait karakterlerin, ders metninde en sık veya en azından çok sık kullanılan karakterler olduğundan emin olun. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Eğitim alan kişi bir dersi geçerse yeni düğmelerde ustalaşmış olmalıdır. Bu, yalnızca ders yeni karakterlerden önemli miktarda içeriyorsa olanaklıdır. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Yeni düğmeli derslerin arasına yineleme dersleri serpiştirin</emphasis
+></term>
+<listitem>
+<para
+>Her iki üç derste bir, yeni düğme içermeyen bir yineleme dersi ekleyin. Bunlar, şimdiye dek tanıtılan tüm karakterleri kapsayan dengeli bir karakter karışımına sahip olmalıdır. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Bu tür dersler, edinilen becerileri güçlendirmeye yardımcı olur ve genel eğitim düzeyini denetlemenin bir yolunu sağlar. Genel yazma becerilerini daha da geliştirmek için yinelenen eğitime de daha uygundurlar. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Büyük harf kullanımına ayrılmış dersler</emphasis
+></term>
+<listitem>
+<para
+>Yalnızca büyük harf kullanımına odaklanan birkaç ders olmalıdır. İdeal olarak büyük harf kullanımı birkaç adımda tanıtılır: Önce yalnızca soldaki &Shift; düğmesi, sonra sağdaki, sonra her ikisi ve ardından bir veya daha çok yineleme dersi. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Büyük harf kullanımında ustalaşmak, on parmak yazmayı öğrenmenin en zor bölümüdür. Bu nedenle bu derslere ek çaba harcanmalıdır. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Klavye yerleşiminin tümünü kapsayın</emphasis
+></term>
+<listitem>
+<para
+>Bu, &Shift; dışındaki niteleyicilerle erişilebilen karakter ve sembolleri de içerir. İdeal olarak gerçek bir klavyede basılı olan her karakter, sayı ve sembol kapsanmalıdır. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Bir kurs ne kadar eksiksiz olursa eğitim alan kişi ondan o kadar çok şey öğrenebilir. Bu, kursu ileri düzeydeki kullanıcılar için de ilgi çekici tutar. </para>
+</note>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>Kursa yeni ders eklemek için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-add.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesini, seçili dersi kursunuzdan kaldırmak için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-remove.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesini, kurstaki dersleri yeniden sıralamak için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-arrow-up.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+>/<inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-arrow-down.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmelerini kullanın. </para>
+<important>
+<para
+>Dersleri silerken dikkatli olun. Bunu yapmak, kurs kullanıcılarının kilit açma ilerlemesini sıfırlayabilir. Bir kursu baştan sona gözden geçirmeyi tasarlıyorsanız var olan kursu yeni bir kursun temeli olarak kullanmak genellikle daha iyidir. </para>
+</important>
+<para
+>Dersin içeriği, sağ alttaki düzenleme alanı kullanılarak düzenlenebilir. Beğendiğiniz metin düzenleyicisinden metin parçalarını kopyalayıp bu alana yapıştırabilirsiniz. </para>
+<para
+>Ders metni alanına yüklenecek genel bir metin dosyası açmak için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-document-open.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesini kullanın. </para>
+<para
+><inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-format-justify-fill.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesi, ders metnini kaydırmak için kullanılabilir. &i18n-ktouch; düzenleyicisi metni, dersin her satırı önerilen 60 karakter sınırını aşmayacak biçimde kaydırır. </para>
+<para
+>Yeni bir ders eklemek istediğinizi varsayalım. Göz önünde bulundurmak isteyebileceğiniz birkaç ilke vardır: </para>
+
+<variablelist>
+<varlistentry
+><term
+><emphasis role="bold"
+>Derslere açıklayıcı bir başlık verin</emphasis
+></term>
+<listitem>
+<para
+>Varsa yeni karakterleri belirtin, yoksa dersin ne hakkında olduğunu belirtin. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>İyi başlıklar, belirli bir konuda eğitim yapmak isteyen birinin doğru kursu bulmasını kolaylaştırır. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Ders metni gerçek sözcük ve tümcelerden oluşmalıdır</emphasis
+></term>
+<listitem>
+<para
+>En iyisi, dersin özgürce seçilmiş bir konuda anlaşılır ve bütünlüklü bir metin oluşturmasıdır. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Gerçek sözcük ve tümcelerle eğitim, gerçek yazmaya daha yakın olduğundan rastgele karakter birleşimleriyle eğitimden daha etkilidir. Üstelik daha eğlencelidir. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Sözcük olmayan karakter birleşimlerinden kaçının</emphasis
+></term>
+<listitem>
+<para
+>Bu, yalnızca birkaç karakterin kullanılabildiği ilk derslerde olanaksız olabilir; ancak olabildiğince erken yalnızca gerçek sözcükler kullanılmalıdır. Asla yanlış yazılmış sözcükler kullanmayın. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Rastgele karakter birleşimlerini yazmak zordur ve günlük yazmada seyrek rastlanır. Yanlış yazılmış sözcükler ise kafa karıştırıcıdır ve eğitim alan kişi yanlış yazımı ezberleyebileceğinden olumsuz bir öğrenme değerine bile sahiptir. </para>
+</note>
+</listitem>
+</varlistentry>
+<varlistentry
+><term
+><emphasis role="bold"
+>Ders metni yaklaşık 600 karakter uzunluğunda olmalıdır</emphasis
+></term>
+<listitem>
+<para
+>Daha uzun olabilirler; 1200 karaktere kadar sorun yoktur, ancak daha kısa derslerden kaçınılmalıdır. Bu özellikle yineleme dersleri için geçerlidir. </para>
+<note>
+<title
+>Gerekçe</title>
+<para
+>Bu aralıkta kalmak, eğitimsiz bir yazarın (dakikada ~120 karakter) bir dersi beş ila on dakikada bitirebilmesini sağlar. Daha uzun dersler usandırıcı, daha kısa olanlar ise etkisizdir. </para>
+</note>
+</listitem>
+</varlistentry>
+</variablelist>
+
+<sect3 id="quality_checks">
+<title
+>Ders Metni Düzenleyicisinde Nitelik Denetimleri</title>
+<screenshot>
+<screeninfo
+>Kurs düzenleme penceresinde nitelik denetimi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="quality_check.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Kurs düzenleme penceresinde nitelik denetimi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yukarıda, sorunlu bir dersin yüklendiği kurs düzenleyicisinin, yerleşik nitelik güvence denetimlerinden birini gösteren bir ekran görüntüsü vardır: Bir ders, bu dersin veya herhangi bir önceki dersin yapılandırılmış yeni karakterleri arasında olmadığı için o derste kullanılamayan karakterler içeriyorsa bunlar kırmızı vurgulanır. İzin verilen sütunun ötesindeki karakterlerin soluk renkte gösterilmesiyle sonuçlanan, pek uzun satırlara yönelik bir denetim de vardır. </para>
+<para
+>Sol yanda, hem yerleşik hem kullanıcı tarafından oluşturulmuş, &i18n-ktouch; uygulamasının bildiği tüm veri dosyalarının bir listesi vardır. Ancak kullanıcı yerleşik bir özkaynak seçerse düzenleyici basit bir görüntüleyiciye indirgenir. Kullanıcı bir klavye yerleşimi seçerse program buna uygun biçimde uyarlanır. </para>
+</sect3>
+</sect2>
+</sect1>
+
+<sect1 id="create_layouts">
+<title
+>Klavye Yerleşimi Oluşturma</title>
+<para
+>Yerleşik &i18n-ktouch; düzenleyicisini kullanarak kendi klavye yerleşimlerinizi oluşturabilirsiniz. Genellikle en iyisi, oluşturmak istediğiniz klavye yerleşimine yakın, var olan bir yerleşimle başlamak ve onu kendi yerleşiminizin temeli olarak kullanmaktır. Böylece çok işten kurtulabilirsiniz.</para>
+
+<sect2 id="layout_properties">
+<title
+>Klavye Yerleşimi Özellikleri</title>
+<para
+>Klavye yerleşimi özellikleri, &i18n-ktouch; klavye yerleşimi oluşturma yardımcısı kullanılarak seçilebilir. Bu yardımcıyı çağırmak için <guilabel
+>Kurs ve Klavye Yerleşimi Düzenleyicisi</guilabel
+> penceresinin araç çubuğundaki <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-document-new.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basmanız gerekir. </para>
+<para
+>&i18n-ktouch; oluşturma yardımcısının ilk sayfası, verinin türünü seçmenizi sağlar. <guilabel
+>Klavye yerleşimi</guilabel
+> ögesini seçin ve <guibutton
+>Sonraki</guibutton
+> düğmesine basın. </para>
+<screenshot>
+<screeninfo
+>Türü seçme</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Türü seçme</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yardımcının ikinci sayfası, yerleşimin başlığını ve adını seçmenizi sağlar. </para>
+<screenshot>
+<screeninfo
+>Yeni yerleşim yardımcısının ikinci sayfası</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_layout1.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni yerleşim yardımcısının ikinci sayfası</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yerleşim başlığı, <link linkend="ktouch_menu"
+>&i18n-ktouch; yapılandırma menüsünün</link
+> yerleşim listesindeki tez seçim menüsü girdisi ve istatistikler için önemlidir. </para>
+<para
+>Yerleşim adı, &i18n-ktouch; tarafından içeride yerleşimin adı olarak kullanılır. </para>
+<screenshot>
+<screeninfo
+>Yeni yerleşim yardımcısının üçüncü sayfası</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_layout2.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni yerleşim yardımcısının üçüncü sayfası</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Yardımcının üçüncü sayfasını kullanarak yerleşiminiz için şablon olarak başka bir yerleşim seçebilirsiniz. Listeden yerleşimi seçin ve <guibutton
+>Bitir</guibutton
+> düğmesine basın. </para>
+<screenshot>
+<screeninfo
+>Yeni yerleşim düzenleme penceresi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="create_layout3.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Yeni yerleşim düzenleme penceresi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>&i18n-ktouch;, klavye yerleşimi verilerinizi girmeniz için hazırlanmış düzenleyici penceresini açar. </para>
+</sect2>
+
+<sect2 id="adding_keys">
+<title
+>Düğme Ekleme</title>
+<para
+>Yerleşime yeni bir normal düğme eklemek için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-add.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> <guilabel
+>Normal Düğme</guilabel
+> düğmesini, yeni bir özel düğme (niteleyici düğmeler, &Space;, &Backspace;, &Tab;, <keycap
+>Büyük Harf</keycap
+> veya &Enter;) eklemek için <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-add.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> <guilabel
+>Özel Düğme</guilabel
+> düğmesini kullanın. <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-edit-delete.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+><guilabel
+>Sil</guilabel
+> düğmesi, seçili bir düğmeyi yerleşiminizden kaldırmak için kullanılabilir. Ölçek, düzenleyici araç çubuğunun sağ bölümündeki sürgü kullanılarak değiştirilebilir. </para>
+<para
+>Tek tek düğmelerin özellikleri, düzenleyici penceresinin alt bölmesi kullanılarak düzenlenebilir. </para>
+<sect3 id="normal_keys">
+<title
+>Normal Düğmeler</title>
+<para
+>Bir düğmenin boyutunu veya özelliklerini değiştirmek kolaydır. </para>
+<para
+>Değiştirmek istediğiniz düğmeye tıklayarak başlayın. Bu, tıklanan düğmeyi geçerli düğme olarak seçer. </para>
+<para
+>Artık düğmenin köşelerinde 4 kare vardır. Bu kareleri sürükleyerek düğme kenarlığını yeni bir konuma sürükleyebilirsiniz. Tüm düğmeyi sürüklemek, düğmenin yerleşimdeki konumunu değiştirmenizi sağlar. </para>
+<para
+>Düğme geometrisinin sayısal özellikleri, düzenleyici penceresinin altındaki bölmenin <guilabel
+>Geometri</guilabel
+> bölümü kullanılarak da değiştirilebilir. </para>
+<screenshot>
+<screeninfo
+>Tek bir düğmenin özelliklerini düzenleme</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="key_editing.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Tek bir düğmenin özelliklerini düzenleme</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Alt bölme, düğmeye basacak parmağı seçmek ve düğmenin dokunsal imleyicisini değiştirmek için de kullanılabilir. </para>
+<sect4 id="key_characters">
+<title
+>Düğme Karakterleri</title>
+<para
+>Bir düğmede gösterilecek karakterler, düzenleyicinin alt bölmesindeki <guilabel
+>Karakterler</guilabel
+> bölümü kullanılarak değiştirilebilir. </para>
+<screenshot>
+<screeninfo
+>Karakter konumunu düzenleme</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="character_editing.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Karakter konumunu düzenleme</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+><inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-add.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basarak bir karakter ekleyebilirsiniz. Seçili bir karakter <inlinemediaobject
+> <imageobject
+> <imagedata fileref="Icon-list-remove.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> düğmesine basılarak kaldırılabilir. </para>
+<para
+><guilabel
+>Konum</guilabel
+> sütununda çift tıklayarak tek tek karakterlerin düğmedeki konumunu da seçebilirsiniz. </para>
+</sect4>
+</sect3>
+<sect3 id="modifier_keys">
+<title
+>Niteleyiciler</title>
+<para
+>&i18n-ktouch; içinde tanımlanabilen birkaç niteleyici düğme vardır. Normal düğmeler gibi düzenlenebilirler, ancak onları uygun biçimde kullanmak için niteleyici düğmenin tanımlayıcısını bilmek yararlıdır. Niteleyici düğme tanımlayıcılarının tablosu aşağıda verilmiştir. </para>
+<table>
+<title
+>Niteleyici Düğmeler</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Niteleyici düğme</entry>
+<entry
+>&i18n-ktouch; içindeki niteleyici kimliği</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry
+>&Alt;</entry>
+<entry
+><literal
+>altgr</literal
+></entry>
+</row>
+<row>
+<entry
+>&Shift;</entry>
+<entry
+><literal
+>left_shift</literal
+> veya <literal
+>right_shift</literal
+></entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</sect3>
+</sect2>
+</sect1>
+
+<sect1 id="custom_lessons">
+<title
+>Özel Dersler</title>
+<para
+>Özel dersler özelliği, istediğiniz bir metni seçerek eğitim gerecinizi kolayca genişletmenizi sağlar. </para>
+<para
+>Özel dersler, <link linkend="picking_a_lesson"
+>normal yerleşik kursların</link
+> hemen yanında her zaman kullanılabilen <guilabel
+>Özel Dersler</guilabel
+> adlı özel bir kursta toplanır. </para>
+<screenshot>
+<screeninfo
+>Özel dersler kursu</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="custom-lessons.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Özel dersler kursu</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Bu özel kurs çoğunlukla diğerleri gibi davranır; eğitim ve istatistik toplama her zamanki gibi çalışır. <guibutton
+>Yeni Ders Ekle</guibutton
+> ögesine veya <guibutton
+>Düzenle</guibutton
+> düğmesine (var olan derslerin kalem simgesi) tıklamak, <link linkend="adding_lessons"
+>normal ders düzenleyicisinin</link
+> sadeleştirilmiş bir sürümünü açar. </para>
+<screenshot>
+<screeninfo
+>Özel ders düzenleyicisi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="custom-lessons-edit.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>Özel ders düzenleyicisi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+<para
+>Düzenleyici, ders metinlerinizin sorunlu bölümlerini vurgular. Klavye yerleşiminizde yazılamayan karakterler koyu kırmızı bir arka planda gösterilir; pek uzun sayılan satırlarda ise fazla karakterler için pembe bir arka plan kullanılır. &i18n-ktouch;, dersin her satırının önerilen 60 karakter sınırını aşmamasını gerektirir. </para>
+<para
+>Düzenlemelerinizi onaylamak için <guibutton
+>Tamamlandı</guibutton
+> düğmesini kullanın veya iptal etmek için düzenleyici penceresini kapatın. </para>
+<tip>
+<para
+>Tüm özel dersler profil ve klavye yerleşimi başına ayrı ayrı saklanır. Bunu, belirli bir eğitim durumuna bağlı olarak farklı ders kümelerini yönetmek için kullanın. </para>
+</tip>
+</sect1>
+
+<sect1 id="sharing_your_results">
+<title
+>Sonuçlarınızı Paylaşma</title>
+<para
+>Kurslarınızı ve klavye yerleşimlerinizi, yerel &i18n-ktouch; veri tabanının dışında ayrı dosyalara kaydetmek olanaklıdır. </para>
+<sect2 id="export_import">
+<title
+>Dışa/İçe Aktarma</title>
+<para
+>Bir kursu veya klavye yerleşimini ayrı bir dosyaya dışa aktarmak için <guilabel
+>Kurs ve Klavye Yerleşimi Düzenleyicisi</guilabel
+> penceresinin sol bölümündeki listeden ilgili ögeyi seçin ve araç çubuğundaki <guibutton
+>Dışa Aktar</guibutton
+> düğmesine basın. </para>
+<para
+>&i18n-ktouch;, standart bir &kde; kaydetme iletişim kutusu açar. Bu iletişim kutusunun ayrıntılı açıklaması &kde; Temelleri belgesinin <ulink url="help:/fundamentals/files.html"
+>Dosya Açma ve Kaydetme</ulink
+> bölümünde bulunabilir. </para>
+<para
+>Kaydedilecek &XML; dosyasının adını ve konumunu seçebilirsiniz. </para>
+<para
+>Dosyalarınızı diğer kullanıcılarla paylaşmaya değer buluyorsanız lütfen bir açıklamayla birlikte <ulink url="mailto:kde-edu@kde.org"
+>kde-edu posta listesine</ulink
+> gönderin. </para>
+<important>
+<para
+>Varsayılan &i18n-ktouch; kurulumuna eklenebilmeleri için verileriniz <ulink url="https://www.gnu.org/licenses/gpl-2.0.html"
+>&GNU; Genel Kamu Lisansı, sürüm 2</ulink
+> altında lisanslanmalıdır. </para>
+</important>
+<para
+>Veri dosyalarınızı &i18n-ktouch; içine aktarmak için araç çubuğundaki <guibutton
+>İçe Aktar</guibutton
+> düğmesine basın ve daha önce &i18n-ktouch; kullanılarak dışa aktarılmış &XML; dosyasını seçin. </para>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+<para
+>&i18n-ktouch;</para>
+<para
+>&ktouch;, telif hakkı 1999-2007:</para>
+<itemizedlist>
+<listitem
+><simpara
+>Håvard Frøiland &Haavard.Froeiland.mail;</simpara
+></listitem>
+<listitem
+><simpara
+>Andreas Nicolai <email
+>andreas.nicolai@gmx DOT net</email
+></simpara
+></listitem>
+</itemizedlist>
+<para
+>&ktouch;, telif hakkı 2011-2019: Sebastian Gottfried <email
+>sebastiangottfried@web DOT de</email
+>. </para>
+
+<para
+>Katkıcılar:</para>
+<itemizedlist>
+<listitem
+><simpara
+>Frank Quotschalla, Almanca klavye, Almanca eğitim dosyası ve çeviri.</simpara
+></listitem>
+<listitem
+><simpara
+>Ernesto Hern&aacute;ndez-Novich, Latin Amerika klavyesi</simpara
+></listitem>
+<listitem
+><simpara
+>Jo&atilde;o Miguel Neves, Portekizce klavye</simpara
+></listitem>
+<listitem
+><simpara
+>Henri Girard, Fransızca klavye</simpara
+></listitem>
+</itemizedlist>
+<para
+><emphasis
+>Klavye ve ders dosyalarına katkıda bulunan (burada adı anılmayan) diğer herkese özel teşekkürler.</emphasis>
+</para>
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+// vim:ts=0:sw=2:tw=78:noet
+-->
